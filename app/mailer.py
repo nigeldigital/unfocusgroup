@@ -10,7 +10,7 @@ import sys
 
 # In dev we reveal the link in the UI because nothing can actually email it.
 # Set to False in production so links only ever travel by email.
-DEV_SHOW_LINKS = True
+DEV_SHOW_LINKS = False
 
 
 def send_link(to_email, subject, url):
